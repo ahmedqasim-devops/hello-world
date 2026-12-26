@@ -11,6 +11,10 @@
 	<label for="Email"><b>Enter Email</b></label>
     <input type="text" placeholder="Enter Email" name="Email" id="Email" required>
     <br>
+	
+	<label for="Mobile"><b>Enter Mobile</b></label>
+    <input type="text" placeholder="Enter Mobile Number" name="Mobile" id="Mobile" required>
+    <br>
     
     <label for="mobile"><b>Enter mobile</b></label>
     <input type="text" placeholder="Enter moible number" name="mobile" id="mobile" required>
